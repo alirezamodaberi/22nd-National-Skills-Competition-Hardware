@@ -74,11 +74,13 @@ This hardware project was designed and developed in connection with the 22nd edi
 └── README.md
 ```
 
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE).
+
 ## Author
 
-**Alireza Modaberi**
-
-Electronics Engineering | Robotics | Embedded Systems
+- Alireza Modaberi — [GitHub Profile](https://github.com/alirezamodaberi)
 
 ---
 
