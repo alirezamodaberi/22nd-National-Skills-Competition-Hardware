@@ -52,9 +52,11 @@
 │
 ├── schematic.PNG
 ├── pcb.PNG
-├── Hardware/
-├── Firmware/
-├── Documentation/
+├── tvto/Sheet1.SchDoc
+├── tvto/PCB1.PcbDoc
+├── tvto/PCB_Project.PrjPcbStructure
+├── tvto/PCB_Project.PrjPcb
+├── README_FA.md
 └── README.md
 ```
 
